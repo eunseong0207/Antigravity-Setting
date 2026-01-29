@@ -1,7 +1,7 @@
 
 # Antigravity Setting
 
-1. 전역 프롬프트 설정 : 모든 프로젝트에서 적용되는 역할
+1. 전역 프롬프트 설정 : 모든 프로젝트에서 적용되는 역할임
 
 ```md
 always use korean to answer. (include thinking process)
